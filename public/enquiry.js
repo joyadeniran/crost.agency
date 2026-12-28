@@ -8,7 +8,7 @@
     data.consent = form.elements.consent.checked
     const missing = [['name', 'your name'], ['email', 'your work email'], ['agency', 'your agency'], ['brief', 'the brief']]
       .filter(([k]) => !String(data[k] || '').trim()).map(([, t]) => t)
-    if (missing.length) return say('Please add ' + missing.join(', ') + '.', true)
+    if (missing.length) return say('Please add ' + (missing.length > 1 ? missing.slice(0, -1).join(', ') + ' and ' + missing[missing.length - 1] : missing[0]) + '.', true)
     if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(data.email)) return say('Please check your work email.', true)
     if (!data.consent) return say('Please tick the box so we can reply to you.', true)
     const button = form.querySelector('button[type=submit]')
