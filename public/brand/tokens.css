@@ -1,0 +1,24 @@
+:root {
+  --crost-forest: #002F2A;
+  --crost-mint: #D8FFE3;
+  --crost-citron: #D2FF32;
+  --crost-linen: #F6F6EC;
+  --crost-jade: #0D614D;
+  --crost-seaglass: #96CFB6;
+  --crost-page: #F6F6EC;
+  --crost-text: #002F2A;
+  --crost-surface: #D8FFE3;
+  --crost-primary: #D2FF32;
+  --crost-on-primary: #002F2A;
+  --crost-inverse: #002F2A;
+  --crost-on-inverse: #D8FFE3;
+  --crost-focus-on-light: #0D614D;
+  --crost-focus-on-dark: #D2FF32;
+  --crost-grid: 8px;
+  --crost-control-height: 48px;
+  --crost-panel-radius: 24px;
+  --crost-control-radius: 100px;
+  --crost-ui-duration: 300ms;
+  --crost-ease: cubic-bezier(.22,.75,.25,1);
+}
+@media (prefers-reduced-motion: reduce){:root{--crost-ui-duration:0ms;}}
