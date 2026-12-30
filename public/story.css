@@ -28,4 +28,4 @@
 .enquiry{background:var(--l);border-radius:var(--crost-panel-radius);padding:clamp(24px,3vw,48px);margin-top:0}
 footer .privacy{margin-top:0}
 @media(max-width:1120px){.steps{grid-template-columns:1fr 1fr;row-gap:40px}}
-@media(max-width:760px){.days,.steps{grid-template-columns:1fr;gap:32px}.turn p{font-size:clamp(28px,8vw,40px)}.mast .row .btn i{display:none}}
+@media(max-width:760px){h1{text-wrap:wrap;font-size:min(10.2vw,64px)}.days,.steps{grid-template-columns:1fr;gap:32px}.turn p{font-size:clamp(28px,8vw,40px)}.mast .row .btn i{display:none}}
