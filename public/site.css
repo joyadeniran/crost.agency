@@ -164,3 +164,5 @@ label{display:block;font-size:15px;font-weight:700}input,textarea,select{display
 .hp{position:absolute;left:-9999px;width:1px;height:1px;overflow:hidden}
 footer .privacy{font-size:14px;opacity:.8;margin-top:16px;padding-bottom:24px}
 footer a[href^="mailto"],footer a[href^="https"]{text-decoration:underline;text-underline-offset:3px}
+
+.backbar{margin:0;padding:10px 5.5%;background:var(--c);color:var(--f);font-size:15px}.backbar a{font-weight:700;text-decoration:underline;text-underline-offset:3px}
